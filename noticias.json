@@ -1,11 +1,31 @@
 {
-  "generated_at": "2026-11-30T14:32:05.188267Z",
-  "status": "ok",
-  "sources_ok": 13,
+  "generated_at": "2026-11-30T14:35:20.043277Z",
+  "status": "partial",
+  "sources_ok": 12,
   "sources_total": 13,
-  "new_articles": 355,
-  "errors": [],
+  "new_articles": 147,
+  "errors": [
+    "Reuters vía Google News: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  ],
   "articles": [
+    {
+      "id": "50a226bf4c7a275de58244bf",
+      "title": "Stocks Bounce Back. The Correction Might Not Be Done Yet.",
+      "url": "https://finance.yahoo.com/m/e6e52d17-6ebf-384a-8ca7-0d215aac66e1/stocks-bounce-back.-the.html?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-11-30T14:32:00Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
+      "id": "3f6f4447f587be8fa43b57a9",
+      "title": "Jensen Huang’s Return Has Left Steve Eisman Furious: Nvidia’s Board Should ‘Resign in Disgrace’",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/11/63699434/steve-eisman-nvidia-board-resignation?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-11-30T14:30:22Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
     {
       "id": "b1e4c20b7793555e001902f2",
       "title": "Sheinbaum presume que México se encuentra entre los países con menor inflación energética de la OCDE - vanguardia.com.mx",
@@ -430,6 +450,15 @@
       "collected_at": "2026-11-30T14:32:05.188267Z"
     },
     {
+      "id": "1a216ebdd960c457f083087b",
+      "title": "Investigación penal a funcionarios del INE - Municipios Puebla",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTHloOGtMZ3dLVU0zTFpTVmxxU0RPcFlyVHFocWtuMjBrLXJETUVFb3Vka3NFSWl0bXBXOXdzVUVxQkV2ZEc4dDVaLXBVTHRyRXBsN2dWUlBIejhJQ2RiWDMybkd6S2ZKQ19NcVBzMFRZLXU5YWxDUHFmejZlakVTUHBn?oc=5",
+      "source": "Municipios Puebla",
+      "category": "Política",
+      "published_at": "2026-11-30T13:31:48Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
       "id": "ceffd91af00a19ca3cf3e63d",
       "title": "EXCLUSIVE: Iraq considers suspending OPEC membership amid capacity clash, sources say - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
@@ -437,6 +466,15 @@
       "category": "Mercados",
       "published_at": "2026-11-30T13:29:45Z",
       "collected_at": "2026-11-30T14:32:05.188267Z"
+    },
+    {
+      "id": "83559a7a58ea6fa983aea9c3",
+      "title": "Necesaria en México una agenda de reformas estructurales: Ceesp - Ovaciones",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDVLY3BRZVZ2SDF4dHFmYW56dHZidFI2NjZRMmlSajZ6Y1NySVlDV2pjLVB0OHNJZ24wTGc4b3N0OFM2NmgwU2FDNXh3ZWltWWdSb1p1TVNhNXY1cVRONm93X3VaVTZZcEZqLV9rQ2RBWE44Z25YSVc2clBIQVVOWkRlckdoYjVVZTRGVDZ6SzU2QTdZcFpHUWVfemxlMVRlLUVERjF5MUtZS1V4WFBv?oc=5",
+      "source": "Ovaciones",
+      "category": "Política",
+      "published_at": "2026-11-30T13:15:00Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
     },
     {
       "id": "155b5bb36bcf83908da7ef1b",
@@ -700,6 +738,15 @@
       "collected_at": "2026-11-30T14:32:05.188267Z"
     },
     {
+      "id": "7066595c6947c46a1c288097",
+      "title": "Pordioseros de la política y el poder - Detona, Real News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGo1bmZFTGFHUWJCV2xBYWpYVDNwYzhUbDlveE1vUEJ1NXJ4YXNGakI2WFoyYks5aXN3T0xfZ2FQVTZTQ3dva0ZudDgyOGpWcVZUTUx4YU1wVkhxX050Xzc3TDF5dTRyNWd5Y2E1NTI1dGd4YXlCSHBIRDRadXk0S1hmSndTOVdIUzJWckZFRTlKa3Y5?oc=5",
+      "source": "Detona, Real News",
+      "category": "Política",
+      "published_at": "2026-11-30T11:25:30Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
       "id": "cf3cdde6580bd37a44ff5e18",
       "title": "Muchos sufrirán más el frío en Hidalgo, sin coordinación - El Sol de México",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRDl6dmNHdVJJWkVQRUdDNTNVS19SWHNNcWNCWDh1bUh6eDEtQ2kyYXhSUXp4dlBzVGcxWTVHaGl2LXZ2SDBRVVR4cDZic0pVeG9ZV1NxSWF6U2RGSWdrUFUyR054QlpIcVpnUUNnUXZ2SXNIYzh6U1YzS1FQd0xUX2NZWUlkc0c4TTU4WFZoOGxXcmlEZVBLQ29iZkJ3VXpJbi1iYl82SnNQVmc?oc=5",
@@ -844,6 +891,15 @@
       "collected_at": "2026-11-30T14:32:05.188267Z"
     },
     {
+      "id": "b86005af770cdb6add4c7a82",
+      "title": "Elecciones España: significado e impacto mercados - Funds Society",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVnZvZWw5Q0RtR1RBWjhHNFU4ZWFzTVFNOE1pdklsNDFWd1dJVHFEOUk4NUV5a3FnSEZJb1NRVGRKanJoZGNxMkJhdnVQUzJUQThUOVN0RXRDMERGaDBCM204bjB3amVlS0h1a0VlOWNYMC1DaDcxVDdQbVJTUWQzMm5VenFfZ3FxVXFDaE16RXlZdUZfZ2E4aWVjVlJaeEdNZXpFMEpqWmMyVEx4Vy1vaWxYX1U4allB?oc=5",
+      "source": "Funds Society",
+      "category": "Política",
+      "published_at": "2026-11-30T10:29:42Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
       "id": "de60108f8cbb72ca10f4836f",
       "title": "What Is the Fed Dot Plot? How to Read FOMC Projections - MLQ.ai",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lQlpkczFRdWZMa2pRT2MtVmVnd05Va2gyZUdaVmwtWU9aQk1CeXpjZkFKVnAyWlRHWXQzQTdCTzJGMXpIMmhieA?oc=5",
@@ -961,6 +1017,15 @@
       "collected_at": "2026-11-30T14:32:05.188267Z"
     },
     {
+      "id": "ce2b6af10369ff868e22aae9",
+      "title": "Investigados pero ¿intocables? - Milenio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONlFKUXNOQ3dXT2NpcVVINHkxMWRYeS0wUThoa1V0YklQdjFGRERVcS04Zkc1UFBQRFlQaTNyQ0FpT014T2FjWUhuendyaWd4N3RyQkVkNTIzWGVIZGdiaHUzbUNoU3JmUk5fTmplMENyMHdUYkJmLTJabzJmZzBTb1VfR0VDUXVVNWVzczQzTDJfSW1NNUxjSVRJdFNIZ9IBngFBVV95cUxQTXJjTWRZUVFURDUxUmVlV0N0bEtfbm8tM1hhXzJEZ3J1aEVEOUpiUjJLWnZINTdsaUJUckdqWncxY2RWM3Y5TEE2LVRGVFU0R1ZscHIwUjRsUHdmQmI1bi1SUmpTWFRTdlhvNTM3NHpWejJTcTI3YzRSeWZMY2pYaGpyZmotS2pLVHVtN1d1LWNSS1VRanBCNFhoaS1Bdw?oc=5",
+      "source": "Milenio",
+      "category": "Política",
+      "published_at": "2026-11-30T09:05:48Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
       "id": "264a1556d9d29501e0a2ffce",
       "title": "U.S. Treasury Yields Rise in Shortened Post-Thanksgiving Trade - WSJ",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTW1zSXpjNUxaVHZQNEZGUnVUWHAzRmlkRzBrd01SbllIUmVUQUVHZFZ5WHlRcmxmd0tWODJwTGRvSGZXRWtIQXd4MEx0LVY5Qi1PazkyX0YyeGZ2TXhlaTNRLVpvUk1rTlB0Qk93bktRRi1UU0R6dU1XOWdjam5MTFByT0h2UG4wMkJTSFhpa0VsRlJlMkVoZUZZcFBfVFUwdzdiSk1LTkM5MC10?oc=5",
@@ -968,6 +1033,15 @@
       "category": "Estados Unidos",
       "published_at": "2026-11-30T08:52:49Z",
       "collected_at": "2026-11-30T14:32:05.188267Z"
+    },
+    {
+      "id": "82903439b0a1369839e50a9e",
+      "title": "Pensiones Issemym en 2027 van a costar $25 mil 840 millones - Milenio",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdTNmbXJHcmYyc3EtWnp3OUFiYUJTQnFoY0c0eUdFaGZsUXVLMWI1aGM3ZWVVRmZGTUh5UTNmVjhaWmV2RTJrU1hmRkR0RzB2T2ZWN3B1R3E4eVN6YUpENmJLcnR3M19aUmlyRXBLTDhqWWV3RDhiZ3d6M1NSUXVpTmZoOTd1am96ald30gGLAUFVX3lxTE5XanZwcEdqNVJ5cEF6M3g0WlhJZE83Q1ppV1RDeFRLWjRvcGJ5UVo5SUgwUW41eUhUY2thcFpqRVNDQU1scHktWUZfaGc5SjJlRDV6TFFZcG5PeTMxTXlBWTlDNkNHU0lTSWtnamhsOEVXVTlaOFhTeldXZ2dWTnd1S2ZOV041N3BqMDQ?oc=5",
+      "source": "Milenio",
+      "category": "Política",
+      "published_at": "2026-11-30T08:49:00Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
     },
     {
       "id": "5b5feb61680b6efc173664ee",
@@ -1114,6 +1188,15 @@
       "collected_at": "2026-11-30T14:32:05.188267Z"
     },
     {
+      "id": "e250c1054f55cdca6746850e",
+      "title": "Todo el poder del monopolio estatal - La Razón de México",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWs5TXBPWGp2blJKQ2Y1UFNpTFllWFJUd2tYdkl5SmRxMGRMcHV4VzRxcC0xdE5uTF9ZaGhjUDlTYzhjSTl0NTZPM01nQ2UyS3JNcVduemY3aHI2XzJzMXVMRXZ3MUc1N3ZmRUpWdHFjVmFpdHg2cDBGNG9fTGFsNm44VlN3Q0HSAaIBQVVfeXFMTlBPN0JoRl9MZU50T0ZNZU80U09DdjNpUjRBSVpvUEVjaXMtZUowVFBzWGstYmNzcTlHUHVkMDBSTXJvSnQwbkNRUU1zRU1oLVUyNnJZNFBFblBRcDhCTWIwUjdraGNiVEduQmZSSEMzMTdjZnZYbzVIenJWaE5lM1NxTmVOZ3RpVzV6dV85OUFEeGhBYXBVQ0ViTktQZmxiNGFn?oc=5",
+      "source": "La Razón de México",
+      "category": "Política",
+      "published_at": "2026-11-30T07:00:00Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
       "id": "b4be8aebe4a4dfb51e612a5a",
       "title": "Nigeria's Dangote oil refinery raises $2 billion in Africa's biggest IPO - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVZuZVJxSVd4SkhOdEpXTFR6OV9kVDJYOGpmdkxvY2NXVWZrUV9GYy1POTh5RXlxRkRsMGtCaGxLRkEzaXBiV3ZqdEpxOElLMEhzZDBDRElxa3pONF9jV0RYU214QW5CZEo4TnNkNTVpVWZsUkpvQXRFOHpzRUZZdGhDWHdyN0o2SkxkNU9FR0tnWkxvbXNCcm1iQUFaazEtSjhaUlItY1ViOG5mbGJDVDV2RXhJeGFJ?oc=5",
@@ -1130,6 +1213,15 @@
       "category": "Estados Unidos",
       "published_at": "2026-11-30T06:30:00Z",
       "collected_at": "2026-11-30T14:32:05.188267Z"
+    },
+    {
+      "id": "03e1c8fe9c84d3c968fc7330",
+      "title": "Reforma fiscal de 2027 podría comprometer la liquidez de las empresas y más en LJA.MX, edición 30/11/2026 - LJA.MX",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIckNEX1hrbjlxSlNjRkVqMkFQcnduMzd4LUdPU1lmZkJBZk5oM3VyOVBIUE9mRTJOZ2NIaXAwLS1iQzU0S1VzaEluNnd2RjRZZG9tLXVETW93dw?oc=5",
+      "source": "LJA.MX",
+      "category": "Política",
+      "published_at": "2026-11-30T06:28:00Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
     },
     {
       "id": "591803a711617a450b7cc8ae",
@@ -1213,6 +1305,15 @@
       "collected_at": "2026-11-30T14:32:05.188267Z"
     },
     {
+      "id": "535777aed7a062b8a20da108",
+      "title": "Billonarios mexicanos - Eje Central",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV3FNNGpKWkdsQWtBa1FYaFV4SV9ib2NPLTNXc2NldFlhVWx1X3MxYXRwdFo5QTdkQ2RxUmVfYzU5dTRoNW0wN01yZDNkcl9Bczh3SjREQXl3VWlSRXYwN1Fhb21vVnByRURGdmhBcmhWM3YwZHFzdWZRYWVnSm1nZHRB?oc=5",
+      "source": "Eje Central",
+      "category": "Política",
+      "published_at": "2026-11-30T06:00:00Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
       "id": "3ef2b86bb493a60f5228c07d",
       "title": "Del efectivo a la economía digital: el reto apenas comienza - El Economista",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlVzdWxTNjZoQjBURm5WR1BHZ3pGVzNPMVFfQ3p2QVBqU1JVY2VCU2tzTXpPMU4tMFZQcmoxc0E1ME1kVFZJaVh1NDdvQXlWMDVLMjFGS0tJNnpTZWlWSlZWaFlrWFJQYXowWnV1dkZqVGg3SXhibERhdVJSS094NUh3R0o4c0pkUEZwanZ3Zkc2VTFKek1HVDE1ZzRCQ21haDdBa1FmSzh4OVnSAbABQVVfeXFMT3ZKMTdKNFkzR0cyQk0tSTdoSVFXa0dyV0hEbkJ2QW9yX010WTA2RlpXM0hHX1dBSGtVc2pkdUhPVlZjZVdZLWFKVnZ2ZXRxTTBYQnF5ejVuYW1GeV9pSlRFQVJ2QWFnTldJQ05reFFLemlVU2pzVHVIYXRVQjhzN2RXVHM3eE5WejhuUno1R2RweFdDWTUwZ2ZYSjU2M2NIYXFUU3k5VVlNWDBSc0RpSE8?oc=5",
@@ -1247,6 +1348,15 @@
       "category": "Mercados",
       "published_at": "2026-11-30T05:40:00Z",
       "collected_at": "2026-11-30T14:32:05.188267Z"
+    },
+    {
+      "id": "b1e2ea56d328a2dffdd16eff",
+      "title": "Morena y las barbas del vecino… ¡español! - RED Michoacán",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcXlNdkk3QjAtbTJnTnlhUXJyOGhpZTlPQlUwLVBMU09RTnpMU1dvZ3FPeWZWZHZEdUdYNXFfTVBEOE1pcTdBMWNtMHdKM1hQYzItMlNXZ0Z6R0dqLUpRZDFxUDBzX09CTlFFbm4zQ1FtMUVzVVNIUHotczZQd2Q4UW9fVGpndw?oc=5",
+      "source": "RED Michoacán",
+      "category": "Política",
+      "published_at": "2026-11-30T05:34:24Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
     },
     {
       "id": "7f6a783de61baec20cd2fe47",
@@ -1319,6 +1429,15 @@
       "category": "Mercados",
       "published_at": "2026-11-30T05:01:00Z",
       "collected_at": "2026-11-30T14:32:05.188267Z"
+    },
+    {
+      "id": "cb01c1cee7025a75a476f8c4",
+      "title": "Inflación médica y cambios fiscales aumentaron siniestralidad en los seguros de gastos médicos - El Economista",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ25zZnBuX1F1YldBRVhmZVFuRXctamFTVGNOZmlfV2tQRlhQMEhRYlhpakV2R3ZHd3duTmhFaE05X3k5U1ZJSnBCUEQ1RU9UU2NIdF8wWnR0SHNIZHhKd3d0NmlnWENMNUgwbzNNRDV5aTBta2xYXy00cy1aN0ZaTmhnaFRlNW1SckJpS1A3d18yaVpxTTF2bmlOVkNXbzB0LXo1VEJ6cFkzLXdrM1EzWTZnVTlGYmllU2VXZTJXT2JEa2M0eDZkdEZWYjFpY3N6RHFDX21wSHlBR3dfalMtOG50NUo2eHPSAewBQVVfeXFMUHVRYzFkYm9ybFJxTVpFU0ZlQkFPNDZtRzgwX08wWnp6Q0J4amlPNzdpYXNjRmhSM0FVQkRjd2pCdklhTEtSUFJSQk5VS1lCbmx0clplbDZXWG5SMzRZQnlRNWgwNDNxdVAySEpCUVA5NXc3bDdvTlZnQkg1WGNBWGM1VlQ5a1ZfUjJGVmZ3anM5VlB6dll6Y1g5b1phRmFjaWRuNlNPc2Riam5aZVNqLXBZMS0wZW1kdXV6YWkyaTVjbWRYQ2lWUDdMcnFIVzVwMGdRQURWZng3YmRYNjlJM1RJcER4QmJIM1Z4NmI?oc=5",
+      "source": "El Economista",
+      "category": "Política",
+      "published_at": "2026-11-30T04:59:39Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
     },
     {
       "id": "7e1037c67ee33bb744dc9496",
@@ -1762,6 +1881,15 @@
       "collected_at": "2026-11-30T14:32:05.188267Z"
     },
     {
+      "id": "c04024d198742305ab6e187c",
+      "title": "Antorcha busca convertirse en fuerza política para gobernar México - www.noroeste.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWlYcmNLcjBwNU9jb2JtaWZ0ZlVXeS1MNGRKdGpBeUhDdElGOE1mUWRmOVVfaWM5bHRrODJiNGFMMTZkVmRuNl85ek1fYXhJZmxfOURTVmNpRl9KM2xGZUFvQ05qRHFIRjY3X0hFUERLczJjTExzY0VONlZXSlB3R0VLUWRHaEpvR08xOGpkVzRUaGxfdG01b0UtTUJ2QTdCWTNZQVh6U05WNFhsb0tpZmZBdnJYaTlneWfSAboBQVVfeXFMUEVpWHJjS3IwcDVPY29ibWlmdGZVV3ktTDRkSnRqQXlIQ3RJRjhNZlFkZjlVX2ljOWx0azgyYjRhTDE2ZFZkbjZfOXpNX2F4SWZsXzlEU1ZjaUZfSjNsRmVBb0NOakRxSEY2N19IRVBES3MyY0xMc2NFTjZWV0pQd0dFS1FkR2hKb0dPMThqZFc0VGhsX3RtNW9FLU1CdkE3QlkzWUFYelNOVjRYbG9LaWZmQXZyWGk5Z3ln?oc=5",
+      "source": "www.noroeste.com.mx",
+      "category": "Política",
+      "published_at": "2026-11-30T00:33:47Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
       "id": "488f1de33352f9173a0d65e4",
       "title": "Panorama complicado para México: inflación al alza y bajo crecimiento: PRI - La Crónica de Hoy",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnhhbFRiVVJuTC16VmpuNjlJOVdrLXkxbFl6LWVyMTJNaTJINVE0NDZvQjl6bmdDM0xNbmRBNjVCbG9YbDYtQmRPMlJURTlfT3JrS0psUmJpSkxldk9mTEhWQjlNRWdHUUxCVDN3amo1TGZSVDZNVk5yQTRMSTlib2FObENpRVU3NmRRbGlzeE9HZ2M5ZVJNLWRONlJITTUzbTZTR2w3d2x2VjhzTTZtVnFfYlR2eGxDVlUyeA?oc=5",
@@ -1805,6 +1933,15 @@
       "category": "Política",
       "published_at": "2026-11-30T00:00:00Z",
       "collected_at": "2026-11-30T14:32:05.188267Z"
+    },
+    {
+      "id": "0ea692248b1812c4d419c8c0",
+      "title": "La AIERA no apoya rebelión fiscal de Salinas Pliego y destacan aplicación de impuestos - vanguardia.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaDcxZ1drQVBrOC1vcUlyM1MtS25pWkZ5VDQxdENRNlNNcHY4anhmbFJiV1FxYWRnMm5oZ21CYUdoWkY3RzRWOFRTYTBBYXU2UEdMcEdkNHlEb2E3QlIyQXRHN2MtNmEtSnVSVVkyNjhtUmNSUUpGRTVCS1BSN1VrWndCbTNzUXF5LXl0ZFhQR2pYNU41YXBnS2RGR01QVEF6UkFuN05PUl9FQld0dUZUbEJYTEV2djE2UE9hTUFQTGYtc3RDNTFpemh3?oc=5",
+      "source": "vanguardia.com.mx",
+      "category": "Política",
+      "published_at": "2026-11-29T23:56:03Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
     },
     {
       "id": "3ad39c3260f1ba577150d535",
@@ -1960,6 +2097,24 @@
       "collected_at": "2026-11-30T14:32:05.188267Z"
     },
     {
+      "id": "321dfa810ce6f5a9dfae6b6b",
+      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+      "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-11-29T19:15:00Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
+      "id": "dda2f7713f3f2591cd3392e4",
+      "title": "El SAT puede considerar tus depósitos bancarios como ingresos y cobrarte impuestos - Xataka México",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1NOTWxaWlBtX3NKV2lIaldPSEhzRm50WTRBeWswU3BZR1ptdnhhM2xWUHJlVUc2OTNCMEZtZUZ2bGlnZ09aeE90YlpfTEg3NWVWcWVoak9WREtCNFRDZEJpMnY5TThGcERCV1ZxX1JENl9GUTl1LTVzOVhJVEl6TFFSeW5JRHNOc0JjdGM0aHI0b2o3NExKb2Ywcy1WdXFWNktPUFh2TzhQMUlzek9PR9IBtgFBVV95cUxPWnJnSVdDTE9mT0pqaXpxNUdQLV9PcEhUcmhULUVsbk0ybzJhRzZkOEswcE8zWmhvZ0REQkNkc0h1NGZ0Y21XTUFBTUxFTVJMRE9VVmk3OFRwcUNvQTBpb3NhdjNHMVZ0Q19oRWQ2ODVaMmppaVk4RGgwWFU1V0l5OC1sSlpZbERGOXBMS2JhSnFFOHVMUUI4N0wxd3FpakIwLS1QR3VKbUFDaVI1SV91WElpNjl2dw?oc=5",
+      "source": "Xataka México",
+      "category": "Política",
+      "published_at": "2026-11-29T19:00:26Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
       "id": "b945a73cf20ffa1dffda5fb4",
       "title": "Sheinbaum atribuye escaso crecimiento a factores externos y defiende economía - Maya Comunicación",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOU9RbzJZLUt4SC1EZkQzRGgtMHNWa1A5MjQ1NXNmc2Q3N2JSTVYyVVI1UHRRUWF5YnRtck9kdzJIbGQ2U2FSZU93a25sSm0zb24wYkpVa3FUUjNhaGhsaUVMdFZidXVNYWNCaWFnRnhKaWpTT0ZvTGhnWGpnWFlRcmZON0J0bl9yNUE?oc=5",
@@ -1978,6 +2133,15 @@
       "collected_at": "2026-11-30T14:32:05.188267Z"
     },
     {
+      "id": "4829fcaeb7a38efa13d2c9d7",
+      "title": "Prodecon atiende dos mil consultas en Edomex; devoluciones de impuestos, de las principales quejas - La Jornada Estado de México",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcTRNV1VjWFNEU09KZG92MHl6cmlkck5kM0EzYkF2Z2ZrUWlBV0hFZ25XZFVVRVpCaHRTdHZNeFRZa2pDSVFlOW9OUTlMWkU1LUlOQ1NiYzk0cEV6VHAwNzJQOFRBQUt3cFdYSUVDcXBjQ01ta1JkWVJzNXpXcW1LRmZweVVQMVBua3hMa1dhQnhpcWRwS09SYVFlck1xTXM?oc=5",
+      "source": "La Jornada Estado de México",
+      "category": "Política",
+      "published_at": "2026-11-29T18:04:54Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
       "id": "beb47be7a8613e4fd1744d2e",
       "title": "Alerta de inflación: OPEP+ advierte sobre nuevos riesgos para la economía mundial - Reporte Indigo",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUzFCV3BGQl94Y2xRR2tyNHp3dEowX3Iwd1VvdVQ2QjhpY1B2aFozTVFQa0Z6bXlyWld5a2Z2NFZaMVZBeWIxN1h0SFUySEw5dWhGbjJqLXBvc3lhYVd4SUl2OUM3bWxVdFg0RmIxLVBaeUhPaF90Y0pDV29HbWlXcUZGSlh2NG5oWFByNW9acVhWbFhweTJWbG5fWG1rel84ZVlBVHJMZExVdHdUemdwWHFvS1dBejdvRjhaWEhkb0pIVUt2OXd5ZHZYZnVVektIRDZCYTRndjh1NVpMdWktYg?oc=5",
@@ -1994,6 +2158,15 @@
       "category": "Mercados",
       "published_at": "2026-11-29T17:03:56Z",
       "collected_at": "2026-11-30T14:32:05.188267Z"
+    },
+    {
+      "id": "d33ec146423b2fda9c448871",
+      "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+      "source": "Bloomberg.com",
+      "category": "Estados Unidos",
+      "published_at": "2026-11-29T16:54:14Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
     },
     {
       "id": "37eb6a6af5f99e6e502afab0",
@@ -2104,6 +2277,15 @@
       "collected_at": "2026-11-30T14:32:05.188267Z"
     },
     {
+      "id": "13c165c3b28a8f6952b87642",
+      "title": "Five things to watch for in the Canadian business world in the coming week - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOTRVcG4tV3FuaGVYb280WlVNTzhSVGRNQUNwYTg2dVM2X2VRSXhwM3hhblZTTEJQNXE1Wm9RcVoyNU1EeTVNd1RJTGxVcENkTkVSZlZ4Ti1melYxNlZwTzAxSWhlLTloS0NTNXdwMDR0Mk5fejN1ZlB2RlluemM4MEZkeGRsSDJCNGNUcA?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "category": "Mercados",
+      "published_at": "2026-11-29T15:00:07Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
+    },
+    {
       "id": "5a1fc342fb7dbe19edd32fca",
       "title": "Tipo de cambio del dólar HOY domingo 29 de noviembre: peso cierra bien la semana y se aleja de la barrera de los 20 - El Mañana de Nuevo Laredo",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaTk2bl8tclNQR2lfVGJ1R2ZjTWVnRVk1WTM0SWZOYkh1OEdETEtrdm9wWTZ0Y3o4VTRlaTA0REFzOHNfRTFQVGxpV3BwWC1SRDBHdkhxYnZPQ0ItbXhxQUYtX1R0MTFETUVIM0Q0MktEdExJdl9oOHczczlOTGhiQTRNcFBpRHhvUVBkbDJOc253ZXVCT0piVEVsRzdCTTk4eW5YamhFR0RKQTh0OVo3LVMzdlhLZw?oc=5",
@@ -2111,6 +2293,15 @@
       "category": "México",
       "published_at": "2026-11-29T14:53:30Z",
       "collected_at": "2026-11-30T14:32:05.188267Z"
+    },
+    {
+      "id": "e388f429e43a7f4547499a58",
+      "title": "Deb Haaland Impulsa Beneficios Fiscales, Salud Pública y Energías Limpias en Nuevo México - N+",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkNfRDZzbHNsZHp2ZkZPRzJLdm1pNEpQTlk5ekJZVTA0ZXFYX2lKRmxCNFVhalM2bFlUQjN4cmN1M05ZRWZNQzRNZVR3ZG9uYUdEU3Y4N1EzdWxaeGhvRnA3WHloM0czWEZvSUpLNkgwNG9ZYTJpaVRUYlFrZFdtSW5PMU55RWNWYzU3TVowM25JakhtQzJYUHpYM0E2M1lhZ2laQ3hTM3NVVjAyZWRETWFEUklTTDVJbTllaHRlWGpqQVVZOXc?oc=5",
+      "source": "N+",
+      "category": "Política",
+      "published_at": "2026-11-29T14:50:58Z",
+      "collected_at": "2026-11-30T14:35:20.043277Z"
     },
     {
       "id": "a9b42f65407e8d38225a94fa",
@@ -2515,195 +2706,6 @@
       "source": "Sin Embargo",
       "category": "Política",
       "published_at": "2026-11-29T06:05:59Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "e91dc0e367d1ed276a82adda",
-      "title": "Philippines challenges Chinese vessel over 'illegal' survey off northern province - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR3JuNWstdHhZVzNnb3BoQ3JpYmk2YTRVUkYxUlBnMnVVOUV6S3k5Q2pzc1ZTd00zZzhqQlpDSl9LR0lIZjEtMFUtSFNuU3N6T1JzZzh3QVNBekloTzF3c0s4cTFTNXlPcHU0VGNuOEpTSlVUUDl5ZzNULTBWb0lqVENVRUJWNURGZ2Nfend4X256YTZicFVSUHhUV2NmVkdlUVVGX2JtRmJyTFc3bHBKS1J3bjNFMEw3UzVPSXVQWEQ0dHVnWXc?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-11-29T05:18:00Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "9065ade3a8f59203691891a5",
-      "title": "Nvidia’s Turbulent Week Exposes Bigger Risks For Markets, El-Erian Warns — ‘Incredible Volatility’",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-turbulent-week-exposes-bigger-risks-el-erian-warns/cNRPD2XR9nX?.tsrc=rss",
-      "source": "Yahoo Finance / Índices",
-      "category": "Mercados",
-      "published_at": "2026-11-29T05:15:12Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "0edb7a47118ea631aeaf92e2",
-      "title": "Nvidia’s Turbulent Week Exposes Bigger Risks For Markets, El-Erian Warns — ‘Incredible Volatility’ - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTF1ZGtDS2x6ZDBMc0ZaOE42eHdIS3FkNWpaQWpubWFWVXVXdDdGSGI1VkJXU0ViT1BqZzlQSUtEcXFZWFMwTkVOZTRGa2ltd2J0Nk9DaUhXSEJQdk5EVUtkOUdTRGlISC03UFhGZVJhck9HM1NUOGlmM1YzUGkyUTZ5c0lNMUNLOFk4OEg2T2hoMzNWWTRPcUFwM2kzS1ZGWmx3?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-11-29T05:15:00Z",
-      "collected_at": "2026-11-30T14:32:05.188267Z"
-    },
-    {
-      "id": "bee9c31a6943e0e3db45f3a7",
-      "title": "Peter Schiff Says America Made A 'Deal With The Devil' To Avoid Financial Crisis — Warns US Economy Is 'One Gigantic Bubble' Waiting To Burst - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3hpMkNPSkl5YXNuRVhEY1NLcmIzTlcxaG5udzdZSVRnVjdseGp0eGFaUk52MkZpTDVIbHVxV2JleVlzaHNQeDd3WUhKVmRWY3RjdzFfRUhMVGFXOHhwTXZOc19nWjlXMkFKU3hRVlEzdG1SVnU3bTFJa3ZWMGlwMW1JYzZuU2g4TTlqTkY3LXh0Zw?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-11-29T03:53:00Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "c4c586c40429a2eafd3df593",
-      "title": "Alito Moreno cuestiona evasión fiscal de Noroña y se lanza contra Morena: “Desprecian a quienes les pagan” - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNN2dVYXJhYnZya1VrOVBna2h3bm9fOWlIRjBzLXAxdUk5NTBnczZsTTA0TjdkanNlekFZcWRMaXNvaWZJR21BLUFScEJOT3FVbWhXUVdQUzVnZlV1TmQ1TTBWSUcxeFdSOElpQTBKOGVtaEtBQkp5RWI1Qm5hVFc3LWJWaGw5Q1ltbUZjdE5QeEFTRTNuSGVKaTBfNEpoeTV4d1BGc0JzZ1dTZE9EQ0lKb1lzVnhRMTktaFVwcGhSbTR0a0F4RXFEczJjSWFvMlVlRHBCU19ibnp6ZXRkNk56ejlGN1ktT3dBZ2JoS1IyYkVrQzhnLXg1NklyZ09yQTZ2cnVQWVJhN3lJRkXSAfoBQVVfeXFMTW9sRnE3d1o2NjJkMmZCVEp5THY1bFQtbHJVZ0tkRFFGUk4tVFczT3ZRVm44dmZoeWItMjZyOE5hVXZ2ZTBoS1JXdWRmLUFsYXBCWVZMNGRUQVJFUHh3bUxfMUNxa0d1SlpXRU1MdVhQUXB0T0NHTGtLUGVKb0NfS2xpQXRndWVqMTlmeWdhX0ROd2h0X0NKNTBmUVliLW83dF9tcm43TG40U1BTdy1kVU9faE1wd0VFSzdUNC1ETmozcVVfQUVXUnVzQTM0YUZNNGxWSXQyMEpGNTJVUXY4bjZ6NHdTRl9jd3liQzRnSkZESnZEMDl4Y2JpUQ?oc=5",
-      "source": "Infobae",
-      "category": "Política",
-      "published_at": "2026-11-29T03:53:00Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "942e75c8172e5fc944a2b963",
-      "title": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17% - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDNLVGs1MER0VzAyZmJEUHg2ZGUyUUt5bDhnaElLMVNtSnI1UmdaLUU5UjQ3VTNsN2NIZ3hqRG1PLVRxejVMMlZoOFRuN2N2NTNKWVN3ajA2T2xpUDBIcDY5ZXBMNjBRMlpIZkRnVWxGR0ZVNmM3amVKWmM0QlNfWFB5ZjZaekYtTVBtLWZZUUh5ZThQVWc?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-11-29T03:27:00Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "de580adcd8043f3a3e881ea7",
-      "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaV9fVGc1U0N0T2RTekJOb2pTNm9Hb0JGemdDQ0w2S1JIdExKYmwyMmZ1N2hTYVJQWFk1LTVJTHZCQlJCZWdZUk01Q0ZRVEVmUGpfa3p0endtNlQwc2pfdkVWMmJocjMtUE4zNDBjeEdMUnVlY2FTbHV1NlRuZXR2cUs0Ti1STEMwZHp6TmJRanZiaGZJ?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-11-29T02:26:00Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "70794c3eac19f8045f5f55da",
-      "title": "Brazil police arrest former Banco Master CEO, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGpuamo3SW5sUWdGT3lmMndWbDlaaDRTazVhbF9ZcGh3MUc4b0h2dnpqMWV3U0RySklGdkptQ25yRC1zcDhpT2V0UGxaQmU5SGd2SVc1T0FsWWZxUjZhNTZZMU04NXo5UVhLWi1YUkVkTTZIRUhya1VKcC1wOTJpb19RRlhPX3dfaXdySVJOdkt0aHlDcEhuWloxckZrLXdISDktVjN0WFZMamxNOGc?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-11-29T01:06:00Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "a87c8c5304c2309ae7c51be9",
-      "title": "Aprueba Congreso la Ley de Ingresos del Estado de Puebla 2027 - El Universal Puebla",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMjRiN0FmQWZjZzFmeEhLYlpCc1FKNmlyQm5KYXN6QmpOeElNWXJ3Z01laUc4R0N6REJnS3ZUMkdGb0xYTDMwOE5tcEE4V0pqZWdjT0s0LWRMVjdQNWU1Y2ZORGtwM3BxVWpndXIwZ2pLa1RlR2kwZV9vTkdOMm15YVIyUDVNTC1CbnpSNFR5VFJZVXJBNEd1V2o5M2tJb28zMEl3UXVmSG9wd9IBvgFBVV95cUxNNUtOTDI2VWZxWGRJZDBRWDJfRmQxUUEwZ1k2c0tkclpGMnZBVlk5cUhEaTZwbERhdC1iMU5lYThyWVdEUW1vckdMY0FhY2VVbFctYzVZVHplQlM3aW96WkF6ZjRyTC1aUmlXN0ZVRUhXZURXVUZIMTdJaTlESEpCcnhSV1NUY3A0aS1wcFNnaGNRY3VWSERNM0xMMVdFaTZybEo5SzhfRWRSaGJTM180N0tZdEhta0xFQnRtTTl3?oc=5",
-      "source": "El Universal Puebla",
-      "category": "Política",
-      "published_at": "2026-11-29T01:05:55Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "3413b9e5f0b9e77f1a1a284c",
-      "title": "Tormenta invernal: cierran zonas montañosas en México - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRFJPTXVwREM2bEdlUFotYXN0ZVY0MV90T0xXWlRQaThKUE11ODNWN2dab3FTOEkwbnBzNTl5UTNBY1M0OFZfU2RxcDktdE9qb2VZZnloUTRUMnRQVFU3dlFneWp5WE5yTVRsZzMwTVZxLUJ3U2pFSktEUzJWRmlzWExueDk4a0ZON0xuV28yU1ltbW1wcklWNHlVOENEbWtzRldSRjhFVlFqaU8tVmfSAbMBQVVfeXFMUHY4OHptVVJycG5QOG9OampweTF3TnAxakx3czR3WnQwYkJFUGs1M3dSZWtDN2NVVGFKXzR5dXdaVTdyMnJPc1RGRHYxY2xCMXV1V01EY1RZQ1NTMm9wVzdVM1I5cUJRS0o5YTZUM2ZjdGxHdzFjUmhGMFN2TGlES2wwdHY2XzlsYW9NRklQOEU0YlJzVWNDbUJMRVJJcjFYdmVzanVXa1dKN3JheGV5d1ZqT0E?oc=5",
-      "source": "El Economista",
-      "category": "México",
-      "published_at": "2026-11-29T00:38:45Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "742a4213aea67815c57d5073",
-      "title": "Precios al consumidor suben 0.54% en el arranque de noviembre - RegeneraciónMX",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUlGZEMzS1RGbUItT1pjdjYyVFJQMXZjU0tKVklHYnRqNV9TYUFLUGd6MDRYWEd2VmJOQnpPUVlabmgtc3RHckF1QlAyaHd5Z2R4TFVIMGUtTE5XX2VSNTF4bkJRUFZkdmZ1eno0cEFUYjdoX0h5NW4tVlhPTDBKRmdBS1JZVGROb2dUVFlB?oc=5",
-      "source": "RegeneraciónMX",
-      "category": "México",
-      "published_at": "2026-11-29T00:25:11Z",
-      "collected_at": "2026-11-30T14:32:05.188267Z"
-    },
-    {
-      "id": "26fd6ef3156f12c03712c4b4",
-      "title": "FGR catea inmuebles en la CDMX relacionados con presuntos actos de corrupción en el INE - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaWNzRkVmY1gxQUJKUHVkc0thR3lYenVGeDdwWk5WMW1pUXZtdkxhcVBZS3hSVDZlZHdWS2lZZ01qVERYc2lfNVVwUDI2cHBLU2NvdUJIckZDVDdkWW1pM2hNLW5BQU8wbWtyejNxdktsN1VhdWFxbjZUMG5aOWtNSnlaanMzYk1NSGVJMlZWeXBVLUtmSkotdXNWU29PLWk5X0dDaG9TdHMwdm9KWjJNczcyQTJyVUpvZjNYRklLNVZKR2FzYmRv0gHMAUFVX3lxTE1ZMHZRSHNvR2FpZnQ5T3VWYlBaNXBuXzAyNWtBanVyUkh3bmJ2eE84Umg3Q2pFU3JUeVhwMjZzWkdWX3dlTnJZTFBwQ1FNSkE5UmxNZmp0c2t4U181WktDMzhLUVQwMVRnZWJPZHQ0amxUTWc4dlI0TDFtQlZ1Sk5ocW1QbGg0ZC1PWXJOTU1iaDZzUl9wdHEtaXB3eERrZmdVN05lbVdWSGNVZGExc0IyT2EyQjM1SURLenVCcGdBN1E0dEw2amZ4cXRHUA?oc=5",
-      "source": "El Economista",
-      "category": "México",
-      "published_at": "2026-11-29T00:08:58Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "8b12ca27ccbb4a2ed3001a61",
-      "title": "Bondi Beach attack hero receives Australia's highest bravery award - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-11-28T23:34:13Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "b3889eaf9eeb336ea9ee913b",
-      "title": "Iran used Starlink in attacks on US forces, Washington Post reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-11-28T23:27:00Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "890fea61065277bcb112bfef",
-      "title": "En Tlahuapan, Armenta Mier encabeza entrega de apoyos y fortalece producción del campo - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXhfSG91QjNOckNqQXRhX3Y1NmpKVWhEQlQwWm41end3LXhOSk5UcThlWUdIT196cnNVUHphSU5CVi1VSHR2LW5LYVBHQk5YVW9FSm5jT1ZZWkFaYTBsMFRGSG1vUmlMMnpmcGJReWhucnhMSU1RWmx5azNJTElxRDBqbnhfZjRCZE5RRjRnZ2laRnRWLWo0RDN3QjBmcmdjX1V1dzNDTXRwQVM3enhrRkZwTEI2ajNtMm9qaFhsdlV4eTdPRHNaWXIxYUFrNU420gHWAUFVX3lxTE4zNllySm5iMWVpYi1ZdEIwajdsMHNWUUtHQXZHQ0w1WE9TOTN2MTNNLWxPOTZPdzRySjVULU5nNnRnalBKOHRzSjhhbUNyZVV1a05adUl1U01mOGdlUG5oTWVicE51eHIwUjhUZWVjNGNjZ3NySWZpRUNqZ212SmJNNktzSTBZcmxpQUJQa0Q5dUZIb0dXZWlHOHZpbjZNejh0QUp4N0tJcTF1cDJPTmFPaG0xdmF0MjJhcmFhcXl3cjRaZnRBOXlHZEZRSGhEbkZlY0hJNEE?oc=5",
-      "source": "El Economista",
-      "category": "México",
-      "published_at": "2026-11-28T23:16:41Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "d16b8b822ce8f77391369c49",
-      "title": "Fiscalía de Bolivia pide la captura de Evo Morales por tentativa de asesinato - Proceso",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZmprcE9nUXlXUk0xRFRmMVJuOUQ1eEFCNXU1NmN2TDloZU9rZks0bEVUNFN3SmlNOEtuWVZWTEEtV2NkczMtSEg3WV9MNVdlcHhCOFcySzdGV042TXlwZ082d3VudGV1aVp5amhDWGFNVEtCUnUyMWJHX19IR2phczNOekd0VW5BYU9nazgwazh5S3V4T085Z1l5RFN2NFFXaTJiVEFLVWpVR1g1bG1RNG1MTmY3eUlObXVjZVliTVU4NEtqeVRxZzJSTFZ1SFc2VUtmTDE4NGE?oc=5",
-      "source": "Proceso",
-      "category": "Política",
-      "published_at": "2026-11-28T23:13:23Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "36e327a6de44d5c1b96a453c",
-      "title": "Juan Pablo de Botton coordinará a secretarios de Finanzas del país - El Heraldo de México",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWUhTMlBSN1ZZSm9ZdkZUdi00OHNKQ3F1dVlUY20yV0NfTEVnVlpXb0ZJRXUxQXVtUVlvSzExalZJaTFZd1lSTzd5dlZabFFGd0ZKRktYMDFlZE9aa2lRZFRrdXNPQmdpTDRPdVdUYlMwb1pvb1VFRXRaLVFGd001S1NnZVBoa2xwSTB1Nl9LUE5CMW9Ea3VtTDd6WHlKOXJZc2QzOFJIaWw0VXdua2FtOXpwMXFNalFmaXRRZTFqcURrTUd1V3QtMDRB?oc=5",
-      "source": "El Heraldo de México",
-      "category": "Política",
-      "published_at": "2026-11-28T23:11:09Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "da381b3bb5369065cd2f9ed9",
-      "title": "Se apuntan 38 para dirigir la Fiscalía General de Michoacán; sustituyen al precandidato de Morena, Carlos Torres - El Universal",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZHppZFNOVzg1YlZNOGdWbmFLWGswSlpOa25qbjdkVEVsV0RNWFU0Zy0wUWJucVZXUTJGcTNIYm4tcF9UZnJXT1lSQnFUR3JTSzhPbU9GcHJpZzdBZmtLUk9IV0lNZjZRSDlsdGRvS0pROHMzLUpHaDF1YjdWS2tjOG0yMWRMYUZFYXg1UFJERnJJenp0SEtYM2ZLZ3BkWFdMSE50bHZxVVZZSFJjcGNuczBvcFNOWXA1c21WR1NvdEVDRnlKTG95TjJYTVRJajN4Tm5abkU2cm5YMTAxbU1XdXM3RdIB9wFBVV95cUxNTmc1c0VlRjlPcWJZRGdrcDNHYjJCWkMyYXNhRnZudS1ROW9fTFJraXd1dExJWjE1YW5DSVlUYTdnT1Z3N0x6R1pHQmpXZ3FVNVVrSTJpQ2JfbmhmM2hqa0Q2b2xJT2JJaUI3d0RtSTNURkxCT1hJWHNVZ180eXhrZnZPMUhEd2otbkVKQk1tMHJjOUhvNzgxdnhEYXZaeVNWeGVfclM3Z2FaMHR0cU5WYkdxakNYWDI3azJGTUZuUXFKb1JLSXVoaEtkTzJBLUowdWk4YTBfdmVjMm0wRTBvWHNGaGNoc3RmNUdwdzctZDlRQmI4aTEw?oc=5",
-      "source": "El Universal",
-      "category": "Política",
-      "published_at": "2026-11-28T23:04:29Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "58e315addd98715409fd17a2",
-      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-11-28T22:30:00Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "f99faa579e1e3440db24d5a0",
-      "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-      "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-11-28T22:15:00Z",
-      "collected_at": "2026-11-29T14:15:40.702204Z"
-    },
-    {
-      "id": "37c33b0178ac11f5bc6f2355",
-      "title": "3 Bank Stocks Investors Are Watching After The United Fidelity Failure - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNHhLSmZRYUhzYWs5VXZCQTlLSTdKam90VUlSLWEyNFF5S1ZITlhkSUhVYlVrOTQyaV9yRnFPc0ZwWDRsb1FxV1Fpakxrdk5pVHV5RjNVeFVaeGpjZno2eWpmMC14NUNBZlhROWd2WFRNYnFiaDNyWFpJdjVuX1ZwVjZFZU9aVDZzci1MclhOYWFLVWFhcFlrVHF4Z1BuUQ?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-11-28T22:07:51Z",
       "collected_at": "2026-11-29T14:15:40.702204Z"
     }
   ]
